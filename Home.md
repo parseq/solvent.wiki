@@ -1,1 +1,1 @@
-# Solvent API description will goes here.
+# Solvent API description will be here

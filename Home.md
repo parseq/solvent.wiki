@@ -1,1 +1,1 @@
-Welcome to the solvent wiki!
+Welcome to the Concentrate / Solvent wiki!

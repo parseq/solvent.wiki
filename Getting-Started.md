@@ -40,5 +40,19 @@ Two tracks are present by default and can be displayed with _Check data sources_
 
 To view BED file data click _add_ button, choose BED file and select _BASIC_BED_ or _VARIANTS_BED_ file types. To simplify Concentrate evaluation we created test data for [BED](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3/archive/684e1286f052cc19da4cfb07bd48cdf9af5633fd.zip) and [VCF](https://gist.github.com/agbragin/a2bb66a56bb98c50fd82314112f0096c/archive/25a6e32e33043fc3394f3e68b21273517c09ea7d.zip) (see below) files. To use test files download and unpack corresponding archives. More on test data sets on [Test Data](https://github.com/parseq/solvent/wiki/Test-Data) page.
 
+To test browser work with BED data and see feature-scale genome browsing in action create _BASIC_BED_ tracks for files  
+_genes.bed_, _gene_regions.bed_, _target_regions.bed_, _quality_regions.bed_, and _VARIANTS_BED_ for _found_variants.bed_ file from [test dataset](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3/archive/684e1286f052cc19da4cfb07bd48cdf9af5633fd.zip).
+
+Turn tracks on and off by checking htem in data sources drop down list. Review behavior of bands from different tracks being combined with each other.
+
+## Filters
+
+Analysis of _found_variants.bed_ file is convinient for filter evaluation. To tune and apply filters open _FITERS_ menu and push _Filters_ button near track corresponding to _found_variants.bed_ file. Choose individual attributes filters can be applied to and combine them with AND, OR or XOR contextes. Push _Filter_ button to apply filter to selected track and review filtered objects.
+
+Detailed filters operation guide will be available soon.
+
+## VCF
+
+
 
 

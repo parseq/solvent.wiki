@@ -36,6 +36,9 @@ We are going to implement work with local references in upcoming releases.
 
 Two tracks are present by default and can be displayed with _Check data sources_ expandable list. Both represents reference genome structure. _Chromosomes_ represents reference genome contigs, _Reference_ represents primary reference sequence.
 
+## BED
+
+To view BED file data click _add_ button, choose BED file and select _BASIC_BED_ or _VARIANTS_BED_ file types. To simplify Concentrate evaluation we created test data for [BED](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3/archive/684e1286f052cc19da4cfb07bd48cdf9af5633fd.zip) and [VCF](https://gist.github.com/agbragin/a2bb66a56bb98c50fd82314112f0096c/archive/25a6e32e33043fc3394f3e68b21273517c09ea7d.zip) (see below) files. To use test files download and unpack corresponding archives. More on test data sets on [Test Data](https://github.com/parseq/solvent/wiki/Test-Data) page.
 
 
 

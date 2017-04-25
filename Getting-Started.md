@@ -8,4 +8,8 @@ Concentrate can be build and run as a standalone application that requires only 
 
 Java 8 or higher is nessesary to run Concentrate (we recommend [Oracle Java](https://java.com/ru/download/)). Please, refer to installation guide for the OS you use.
 
-The simplest way to run Concentrate is to download standalone version binary.
+The simplest way to run Concentrate is to download standalone version binary from the latest [release](https://github.com/parseq/solvent/releases).
+
+You can also build standalone version of Solvent from the source, please, refer to [README](https://github.com/parseq/solvent) for further details.
+
+## Startup

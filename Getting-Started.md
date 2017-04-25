@@ -13,3 +13,29 @@ The simplest way to run Concentrate is to download standalone version binary fro
 You can also build standalone version of Solvent from the source, please, refer to [README](https://github.com/parseq/solvent) for further details.
 
 ## Startup
+
+Move to the folder with concentrate binary and start executable war file with Java:
+```
+java -jar concentrate-1.2.0-RELEASE.war
+```
+Concentrate should start on the port 8080. To connect to it open your favourite web browser and type in the address line:
+```
+http://localhost:8080/
+```
+Main Concentrate window should appear.
+
+## Work with reference genomes
+
+Concentrate is designed to be able to work with local as well as remote reference genomes. However, current release support remote references only. RESTful HTTP [web service](https://reference-explorer.mss.parseq.pro/refservice/api/0/references) is used to provide access to reference genome data. GUI version is also [available](https://reference-explorer.mss.parseq.pro/reference-explorer-service-web-client/#/home).
+
+GRCh37 reference added for testing and evaluation, it will be used throughout this tutorial. If you are interested in work with other references, please, contact us by [email](mailto:a.g.bragin@gmail.com).
+
+We are going to implement work with local references in upcoming releases.
+
+## Default tracks
+
+Two tracks are present by default and can be displayed with _Check data sources_ expandable list. Both represents reference genome structure. _Chromosomes_ represents reference genome contigs, _Reference_ represents primary reference sequence.
+
+
+
+

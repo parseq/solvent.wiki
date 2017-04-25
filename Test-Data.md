@@ -12,6 +12,8 @@ BED (Browser Extensible Data) provides a way to define named bands. Numerous var
 
 BED files were generated to emulate real-life hierarchy of attributes participating in target sequencing. BED provided represents artifical target sequencing panel for set of genes with target regions being located in exon sequences. Quality regions track represents results of emulated sequencing reaction being presented in QC terms. _BED file with found variants_ (see below) represents variants being discovered durin sequncing process.
 
+All BED files listed could be downloaded in batch using the [link](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3/archive/684e1286f052cc19da4cfb07bd48cdf9af5633fd.zip).
+
 * [3-column BED file](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3#file-3-column-bed)
 * [Genes](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3#file-genes-bed)
 * [Gene regions](https://gist.github.com/agbragin/cdfe3f3a5c87716158accc200b0677b3#file-gene_regions-bed)
@@ -29,6 +31,8 @@ BED file with fixed metadata fields was created for testing purposes. To rewiew 
 VCF (Variant Call Format) is _de facto_ standard of genetic variation data storage. The detailed [description](http://www.internationalgenome.org/wiki/Analysis/variant-call-format) and format [specifications](http://samtools.github.io/hts-specs/) can be found elsewhere.
 
 VCF files contain extensive metadata that can be used for filtering. To review broad diversity of VCF files and their metadata both VCF files from variant callers and databases could be used.
+
+All VCF files listed could be downloaded in batch using the [link](https://gist.github.com/agbragin/a2bb66a56bb98c50fd82314112f0096c/archive/25a6e32e33043fc3394f3e68b21273517c09ea7d.zip).
 
 ### Variant caller generated VCF
 

@@ -4,7 +4,7 @@ Currently Concentrate works with BED and VCF files. GFF / GVF and BAM support co
 
 _All test data should be analyzed with GRCh37.p13 reference genome!_
 
-Test data files are packed in 7z archive and shipped together with every release distribution.
+Test data files are packed in 7z archive and shipped together with every [release distribution](https://github.com/parseq/solvent/releases).
 
 ## BED
 

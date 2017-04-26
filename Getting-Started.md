@@ -41,7 +41,7 @@ Two tracks are present by default and can be displayed with _Check data sources_
 To view BED file data click _add_ button, choose BED file and select _BASIC_BED_ or _VARIANTS_BED_ file types. To simplify Concentrate evaluation we created test data for BED and VCF (see below) files. To use test files download and unpack corresponding archives from release distribition. More on test data sets on [Test Data](https://github.com/parseq/solvent/wiki/Test-Data) page.
 
 To test browser work with BED data and see feature-scale genome browsing in action create _BASIC_BED_ tracks for files  
-_genes.bed_, _gene_regions.bed_, _target_regions.bed_, _quality_regions.bed_, and _VARIANTS_BED_ for _found_variants.bed_ file from test dataset included into _test_data.7z_ archive.
+_genes.bed_, _gene_regions.bed_, _target_regions.bed_, _quality_regions.bed_, and _VARIANTS_BED_ for _found_variants.bed_ file from test dataset included into _test_data.zip_ archive.
 
 Turn tracks on and off by checking them in data sources drop down list. Review behavior of bands from different tracks being combined with each other.
 
@@ -53,4 +53,4 @@ Detailed filters operation guide will be available soon.
 
 ## VCF
 
-To analyze VCF files unpack _test_data.7z_ archive and create corresponding tracks using _VCF_ file type. VCF files contains rich metadata suitable for filtering.
+To analyze VCF files unpack _test_data.zip_ archive and create corresponding tracks using _VCF_ file type. VCF files contains rich metadata suitable for filtering.

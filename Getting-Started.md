@@ -38,7 +38,7 @@ Two tracks are present by default and can be displayed with _Check data sources_
 
 ## BED
 
-To view BED file data click _add_ button, choose BED file and select _BASIC_BED_ or _VARIANTS_BED_ file types. To simplify Concentrate evaluation we created test data for BED and VCF (see below) files. To use test files download and unpack corresponding archives from release distribition. More on test data sets on [Test Data](https://github.com/parseq/solvent/wiki/Test-Data) page.
+To view BED file data click _add_ button, choose BED file and select _BASIC_BED_ file type. To simplify Concentrate evaluation we created test data for BED and VCF (see below) files. To use test files download and unpack corresponding archives from release distribition. More on test data sets on [Test Data](https://github.com/parseq/solvent/wiki/Test-Data) page.
 
 To test browser work with BED data and see feature-scale genome browsing in action create _BASIC_BED_ tracks for files  
 from test data archive.

@@ -14,9 +14,9 @@ You can also build standalone version of Solvent from the source, please, refer 
 
 ## Startup
 
-Move to the folder with concentrate binary and start executable war file with Java:
+Move to the folder with concentrate binary and start jar file with Java:
 ```
-java -jar concentrate-1.2.0-RELEASE.war
+java -jar concentrate-1.4.0-RELEASE.jar
 ```
 Concentrate should start on the port 8080. To connect to it open your favourite web browser and type in the address line:
 ```

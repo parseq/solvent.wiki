@@ -6,7 +6,7 @@ _All test data should be analyzed with GRCh37.p13 reference genome!_
 
 Test data files are packed in zip archive and shipped together with every [release distribution](https://github.com/parseq/solvent/releases).
 
-Test data on [Concentrate demo stand](https://conc.apps.parseq.pro/) is located at /test_data.
+Test data on [Concentrate demo stand](https://conc.apps.parseq.pro/) is located at `/demo_data`.
 
 ## BED
 

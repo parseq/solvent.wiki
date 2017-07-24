@@ -49,7 +49,7 @@ Turn tracks on and off by checking them in data sources drop down list. Review b
 
 Analysis of _found_variants.bed_ file is convinient for filter evaluation. To tune and apply filters open _FITERS_ menu and push _Filters_ button near track corresponding to _found_variants.bed_ file. Choose individual attributes filters can be applied to and combine them with AND, OR or XOR contextes. Push _Filter_ button to apply filter to selected track and review filtered objects.
 
-Detailed filters operation guide is available on separate page.
+Detailed filters operation guide is available on [separate page](https://github.com/parseq/solvent/wiki/Filters).
 
 ## VCF
 

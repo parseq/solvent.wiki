@@ -50,6 +50,10 @@ Every logical context can be used in query expression as a condition inside anot
 
 To filter target track use filter button on the right of target track.
 
+Track filtration UI view:
+
+![filters](https://gist.githubusercontent.com/amafanasyev/460ea5042851b64672d2368823ca01d2/raw/95aa52f4c52f4559b2284926f5b05845cd6b8892/filtration.png)
+
 ## Add new attribute filter
 
 To add new attribute filter (condition) to the expression:

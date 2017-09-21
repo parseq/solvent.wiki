@@ -4,6 +4,6 @@ Concentrate is created by [Parseq Lab](http://parseq.pro) team and is under acti
 
 To get started with Concentrate follow [Getting Started](https://github.com/parseq/solvent/wiki/Getting-Started) guide.
 
-The latest vestion of Concentrate binaries as well as [test data](https://github.com/parseq/solvent/wiki/Test-Data) can be found in [releases](https://github.com/parseq/solvent/releases) section.
+The latest version of Concentrate binaries as well as [test data](https://github.com/parseq/solvent/wiki/Test-Data) can be found in [releases](https://github.com/parseq/solvent/releases) section.
 
 
